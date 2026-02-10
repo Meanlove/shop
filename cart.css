@@ -1,0 +1,138 @@
+.name-store{
+    text-align: center;
+    text-decoration: underline;
+    padding-left: 30px;
+}
+.header{
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+    text-transform: uppercase;
+    box-shadow: 0 2px 8px #e60012;
+}
+nav{
+    justify-items: end;
+    flex: 1;
+}
+nav ul{
+    display: flex;
+    flex: 1;
+    gap: 15px;
+    list-style: none;
+    justify-items: end;
+    padding: 0;
+    margin: 0;
+}
+nav ul li a{
+    display: flex;
+    text-decoration: none;
+    padding: 8px 15px;
+    color: #000;
+    border-radius: 5px;
+    /* background: linear-gradient(#1A3D64, #0d71e3); */
+    transition: 0.3s ease;
+}
+nav ul li a:hover{
+    color: #fff;
+    background: linear-gradient(150deg, red, #53629E);
+    transform: scale(1.2);
+}
+#menu{
+    border: none;
+    height: 100px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: none;
+    padding: 0;
+}
+.cart{
+    cursor: pointer;
+    padding: 10px;
+    margin: 10px;
+}
+.icon{
+    display: block;
+    width: 200px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    color: #000;
+}
+.cart-container{
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 2px 1px #0f0f0f0f;
+    padding: 40px;
+    margin: 30px;
+    width: 90%;
+}
+.top{
+    display: flex;
+    padding: 15px;
+    margin: 20px;
+    gap: 10px;
+    justify-content: space-between;
+    align-self: center;
+    text-align: center;
+    color: #fff;
+    background-color: #e60012;
+    font-weight: bold;
+    font-size: 1.4rem;
+    border: none;
+    border-radius: 15px;
+}
+.quantity{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.top-list{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: auto;
+    margin: 30px;
+}
+.order{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.t-p-b{
+    gap: 0;
+    padding: 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.btn-remove{
+    color: red;
+}
+.number{
+    width: 25px;
+    padding: 8px 12px;
+    font-size: 1rem;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.3s;
+}
+.number:focus{
+    border-color: #e60012;
+    box-shadow: 0 0 5px rgba(230, 0, 18, 0.5);
+}
+.img-pro{
+    width: 100px;
+    height: 200px;
+}
+.solid{
+    display: flex;
+    border: 2px solid black;
+    width: 45%;
+    align-items: flex-end;
+    justify-self: flex-end;
+    padding: 0;
+    margin: 0;
+}

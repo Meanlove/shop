@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <div class="header">
+        <h2 class="name-store">Uchiha Store</h2>
+        <nav>
+            <ul id="menu" hidden>
+                <li><a href="shop.html" target="_self">Home</a></li>
+                <li><a href="products-shop.html" target="_self">Products</a></li>
+                <li><a href="about-shop.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <label for="menu" id="menu">
+        <button onclick="menu.hidden^=1" id="menu">&#9776</button></label>
+        <div class="cart">
+            <a class="icon" href="cart🛒.html">🛒</a>
+    </div>
+    </div>
+    <form action="#" method="post" class="contact">
+        <h3 class="caption">Contact Us</h3>
+        <div class="name">
+    <label for="name">Full Name</label>
+        <input type="text" name="name" id="name" placeholder="Your full name" required></div>
+        <div class="email">
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="Your email" required></div>
+    <div class="message">
+    <label for="message">Your Message</label>
+    <textarea id="message" name="message" placeholder="Type your message here..." required></textarea></div>
+    <button onclick="alert('')" class="btn-submit">submit</button>
+</form>
+</body>
+</html>
